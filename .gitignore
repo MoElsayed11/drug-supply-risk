@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# logs
+logs/*.log
+
+# data: keep daily snapshots in git (small, gzipped), ignore the rest
+data/raw/bulk/*
+data/clean/*
+!data/raw/bulk/.gitkeep
+!data/clean/.gitkeep
